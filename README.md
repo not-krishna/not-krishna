@@ -1,320 +1,75 @@
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-<!--   ANANDHU KRISHNA  —  GitHub Profile README                                 -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<!-- ───────────────────────── ANIMATED HEADER ───────────────────────── -->
+# Anandhu Krishna
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6c3ce9,100:a855f7&height=220&section=header&text=Anandhu%20Krishna&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%E2%80%A2%20Product%20Design%20%E2%80%A2%20Engineering&descSize=18&descColor=c4b5fd&descAlignY=55&fontFamily=Montserrat" width="100%"/>
+### Creative Technologist · Product Designer who builds
 
-<!-- ───────────────────────── TYPING EFFECT ───────────────────────── -->
+I design SaaS, AI and dashboard experiences, then ship them with React,
+Tailwind and design systems — turning complexity into interfaces people
+actually enjoy using.
 
-<br/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=Securing+the+digital+frontier;Designing+interfaces+that+feel+alive;Building+products+people+actually+love" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- ───────────────────────── PROFILE VIEWS & FOLLOWERS ───────────────────────── -->
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=not-krishna&label=Profile%20Views&color=6c3ce9&style=for-the-badge&abbreviated=true" alt="Profile Views"/>
-  &nbsp;
-  <a href="https://github.com/not-krishna?tab=followers">
-    <img src="https://img.shields.io/github/followers/not-krishna?label=Followers&style=for-the-badge&color=a855f7&labelColor=0d1117&logo=github" alt="Followers"/>
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-not--krishna.vercel.app-6c3ce9?style=for-the-badge)](https://not-krishna.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anandhu%20Krishna-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anandhukrishnaux)
+[![Behance](https://img.shields.io/badge/Behance-4krishna-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/4krishna)
+[![Instagram](https://img.shields.io/badge/Instagram-akito.fr-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/akito.fr)
 
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                        ABOUT ME SECTION                          -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
+## What I do
 
-## About Me
+- **Product design** — UX research, flows, wireframes and high-fidelity
+  prototypes in Figma for SaaS and AI products
+- **Design systems** — tokens, components and patterns that keep mobile and
+  web consistent as products scale
+- **Front-end engineering** — responsive React, Next.js and Tailwind
+  interfaces with an eye on performance and accessibility
+- **Design automation** — Figma plugins and tooling that remove repetitive
+  design work
+- **Teaching** — UI/UX instructor and mentor for students building real
+  startup projects
 
-```yaml
-name: Anandhu Krishna
-handle: "@not-krishna"
-located_in: India
-current_focus:
-  - Cybersecurity Research & Ethical Hacking
-  - Product Design & UX Engineering
-  - Full-Stack Web Development
-education: B.Tech in Computer Science
-passion: Crafting secure, beautiful digital experiences
-hobbies:
-  - Late-night coding sessions with lo-fi beats
-  - Pushing pixels until they're perfect
-  - Converting caffeine into code
-  - Breaking things (ethically) to make them stronger
-```
+## Selected work
 
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                    CONNECT WITH ME SECTION                       -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
+- **[Capture](https://not-krishna.vercel.app/)** — offline-first event
+  management and volunteer coordination, built with Next.js, Firebase and
+  Tailwind as an installable PWA
+- **[Chain Reaction Z](https://crx.run.place)** — real-time multiplayer game
+  with React, Node.js and Socket.io
+- **[Ekya Nava redesign](https://ekya-nava-redesign.vercel.app)** —
+  research-backed admissions landing page focused on clarity and conversion
+- **[Portfolio](https://not-krishna.vercel.app/)** — case studies, brand
+  systems and product design work
 
-## Connect
+## Toolbox
 
-<div align="center">
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26?style=flat-square&logo=adobe&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=flat-square&logo=firebase&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5c3ee8?style=flat-square&logo=opencv&logoColor=white)
 
-<a href="https://www.linkedin.com/in/4krishna" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-%23a855f7.svg?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://instagram.com/akito.fr" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-%239333ea.svg?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram"/>
-</a>
-&nbsp;
-<a href="https://behance.net/4krishna" target="_blank">
-  <img src="https://img.shields.io/badge/Behance-%236c3ce9.svg?style=for-the-badge&logo=behance&logoColor=white&labelColor=0d1117" alt="Behance"/>
-</a>
-&nbsp;
-<a href="mailto:akito4krishna@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-%237c3aed.svg?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Gmail"/>
-</a>
+## Currently
 
-</div>
+- Contributing to open source across design systems, the Figma/Adobe
+  ecosystem, creative coding and accessibility
+- Exploring computer vision with OpenCV for design tooling
+- Building Pixel Culture, an Indian-rooted design practice
 
-<!-- ───────────────────────── DIVIDER ───────────────────────── -->
+## Open source
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+I care about the seam between design and engineering: accessible components,
+design tokens that survive contact with production, and tools that make
+designers faster. Contributions and experiments land here as they merge.
 
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                     TECH STACK SECTION                           -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## Tech Arsenal
+---
 
 <div align="center">
 
-### Languages & Frameworks
-
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="48" height="48"/>
-      <br/><b>JavaScript</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="48" height="48"/>
-      <br/><b>Python</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="48" height="48"/>
-      <br/><b>React</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="48" height="48"/>
-      <br/><b>TypeScript</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="48" height="48"/>
-      <br/><b>Kotlin</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48"/>
-      <br/><b>HTML5</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48"/>
-      <br/><b>CSS3</b>
-    </td>
-  </tr>
-</table>
-
-### Design & Creative
-
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="48" height="48"/>
-      <br/><b>Figma</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/framermotion/framermotion-original.svg" alt="Framer" width="48" height="48"/>
-      <br/><b>Framer</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/1200px-Adobe_Photoshop_CC_icon.svg.png" alt="Photoshop" width="48" height="48"/>
-      <br/><b>Photoshop</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adobe_Illustrator_CC_icon.svg/1200px-Adobe_Illustrator_CC_icon.svg.png" alt="Illustrator" width="48" height="48"/>
-      <br/><b>Illustrator</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://img.shields.io/badge/Ae-7c3aed?style=flat-square&logo=adobe&logoColor=white" alt="Adobe Express" height="48"/>
-      <br/><b>Adobe Express</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt="Canva" width="48" height="48"/>
-      <br/><b>Canva</b>
-    </td>
-  </tr>
-</table>
-
-### Tools & Platforms
-
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="48" height="48"/>
-      <br/><b>GitHub</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="48" height="48"/>
-      <br/><b>Git</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48"/>
-      <br/><b>VS Code</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="48" height="48"/>
-      <br/><b>Linux</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" width="48" height="48"/>
-      <br/><b>Firebase</b>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" width="48" height="48"/>
-      <br/><b>Vercel</b>
-    </td>
-  </tr>
-</table>
-
-### Security & Networking
-
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-7c3aed?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=0d1117)
-![Wireshark](https://img.shields.io/badge/Wireshark-a855f7?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=0d1117)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-6c3ce9?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=0d1117)
-![Nmap](https://img.shields.io/badge/Nmap-9333ea?style=for-the-badge&logo=nmap&logoColor=white&labelColor=0d1117)
-![Metasploit](https://img.shields.io/badge/Metasploit-7c3aed?style=for-the-badge&logo=metasploit&logoColor=white&labelColor=0d1117)
+*Design like an artist. Build like a craftsman. Ship like it matters.*
 
 </div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                    GITHUB STATS SECTION                          -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## GitHub Analytics
-
-<div align="center">
-
-<!-- Row 1: Stats + Streak -->
-<p>
-  <a href="https://github.com/not-krishna">
-    <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=not-krishna&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&hide_title=false&bg_color=0d1117&title_color=a855f7&icon_color=6c3ce9&text_color=c9d1d9&ring_color=a855f7" alt="GitHub Stats"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/not-krishna">
-    <img width="49%" src="https://streak-stats.demolab.com?user=not-krishna&hide_border=true&background=0d1117&stroke=21262d&ring=6c3ce9&fire=a855f7&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=a855f7&sideLabels=8b949e&dates=6e7681" alt="GitHub Streak"/>
-  </a>
-</p>
-
-<!-- Row 2: Top Languages -->
-<a href="https://github.com/not-krishna">
-  <img width="40%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=not-krishna&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&langs_count=8" alt="Top Languages"/>
-</a>
-
-<!-- Row 3: Activity Graph -->
-<br/><br/>
-<a href="https://github.com/not-krishna">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=not-krishna&bg_color=0d1117&color=a855f7&line=6c3ce9&point=ffffff&area=true&area_color=a855f733&hide_border=true&custom_title=Contribution%20Graph" alt="Activity Graph"/>
-</a>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                     TROPHIES SECTION                             -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## Trophies
-
-<a href="https://github.com/not-krishna">
-  <img src="https://github-trophies.vercel.app/?username=not-krishna&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies" width="98%"/>
-</a>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                CURRENT FOCUS SECTION                             -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-## Current Focus
-
-<table align="center">
-  <tr>
-    <td><b>Currently Working On</b></td>
-    <td>Full-stack products & cybersecurity research</td>
-  </tr>
-  <tr>
-    <td><b>Currently Learning</b></td>
-    <td>Advanced pentesting, Cloud Security, Next.js</td>
-  </tr>
-  <tr>
-    <td><b>Looking to Collaborate</b></td>
-    <td>Open-source security tools & creative web apps</td>
-  </tr>
-  <tr>
-    <td><b>Ask Me About</b></td>
-    <td>UI/UX Design, Web Security, React, Product Strategy</td>
-  </tr>
-  <tr>
-    <td><b>Fun Fact</b></td>
-    <td>I design in light mode but code in dark mode</td>
-  </tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                   RANDOM DEV QUOTE                               -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## Dev Wisdom
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true" alt="Random Dev Quote" width="70%"/>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                     SIGNATURE FOOTER                             -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-```
- ╔══════════════════════════════════════════════════════════════════╗
- ║                                                                  ║
- ║   "Design like an artist. Build like a craftsman.                ║
- ║    Secure it like a hacker."                                     ║
- ║                                                    — @not-krishna ║
- ║                                                                  ║
- ╚══════════════════════════════════════════════════════════════════╝
-```
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6c3ce9,100:a855f7&height=120&section=footer" width="100%"/>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--              Made with care by Anandhu Krishna                   -->
-<!-- ═══════════════════════════════════════════════════════════════════ -->
