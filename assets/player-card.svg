@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Player card">
+<style>text{font-family:ui-monospace,Menlo,Consolas,monospace}.xp{animation:xp 3.2s ease-in-out infinite alternate}@keyframes xp{from{width:610px}to{width:735px}}.heart{animation:pulse 1.6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.18)}}.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width="1200" height="190" rx="18" fill="#12172b" stroke="#ffb7c9" stroke-opacity=".5"/>
+<rect x="18" y="18" width="1164" height="154" rx="12" fill="none" stroke="#3b4470" stroke-dasharray="7 7"/>
+<text x="48" y="62" font-size="27" font-weight="700" fill="#fff7e6">PLAYER 01 · AKITO</text>
+<text x="48" y="94" font-size="17" fill="#cfd6ff">class: creative technologist    guild: pixel culture    base: bengaluru</text>
+<text x="48" y="132" font-size="16" fill="#ffb7c9">HP</text>
+<g fill="#ff5d73" font-size="24"><text class="heart" x="92" y="134">♥</text><text class="heart" x="124" y="134">♥</text><text class="heart" x="156" y="134">♥</text><text class="heart" x="188" y="134">♥</text><text x="220" y="134" fill="#5b638c">♥</text></g>
+<text x="292" y="132" font-size="16" fill="#9fe8c1">XP</text>
+<rect x="336" y="116" width="760" height="18" rx="9" fill="#232946"/>
+<rect class="xp" x="336" y="116" height="18" rx="9" fill="#7ee2a8"/>
+<text x="48" y="164" font-size="15" fill="#ffe9ef">current quest: merge good PRs in design-system &amp; creative-coding repos <tspan class="blink">▮</tspan></text>
+</svg>
