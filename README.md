@@ -1,66 +1,83 @@
+<div align="center">
+
+<img src="assets/sakura-hero.svg" alt="akito — sakura night, Mt Fuji and a torii gate, petals falling" width="100%"/>
+
+<sub>桜の夜 · sakura night — hand-coded SVG, petals included. no templates were harmed.</sub>
+
+</div>
+
 ```text
-                    ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. ･
-                         ___
-                        /   \
-                       /  ●  \        富 士 山
-                      /_______\
-                 〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜
-              〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜
-        ⛩
-       ─┼─          a n a n d h u   k r i s h n a
-      ──┼──         クリエイティブ・テクノロジスト
-     ───┼───
-    ────┼────       デザイン × コード
-   ─────┼─────
+        ✿  ·    ✿        ようこそ        ✿   ·   ✿
+     ✿    ╱│╲      welcome to my      ╱│╲    ✿
+   ·     ╱ │ ╲     little corner     ╱ │ ╲  ·
+        ╱  │  ╲   of the internet   ╱  │  ╲
+  ✿    ────┴────                 ────┴────    ✿
+              ⛩  デザイン × コード  ⛩
 ```
 
-こんにちは、I'm Anandhu — most people online know me as **akito**, here I'm `not-krishna`.
+I'm Anandhu — most people online call me **akito**. I design products and then
+I build them. That order matters to me: a screen that only looks good in Figma
+is a poster, not a product.
 
-I design products and then I build them. That order matters to me. Too many good designs die in handoff, so I learned React, and now the thing I draw in Figma is usually the thing that ships.
+Most days I'm somewhere between a design system, a React codebase, and a
+whiteboard arguing about spacing. I teach UI/UX too, which mostly means I get
+asked "but why?" a lot, and honestly, fair.
 
-My day job is product design — SaaS dashboards, AI tools, the kind of dense screens where every pixel has to earn its place. I care about design systems a lot, maybe too much. Tokens, components, the boring plumbing that decides whether a product still looks like itself two years later.
+<div align="center">
+<img src="assets/player-card.svg" alt="Player card — akito, creative technologist, current quest: open source" width="100%"/>
+</div>
 
+### 🗺️ quest log — 仕事
+
+Things I've actually shipped, not just screenshotted:
+
+- **[Capture](https://not-krishna.vercel.app/)** — offline-first event &
+  volunteer coordination. Next.js, Firebase, PWA. Works when the venue wifi
+  doesn't, which is most venues.
+- **[Chain Reaction Z](https://crx.run.place)** — a real-time multiplayer
+  game (React + Node + Socket.io). Built it to understand latency the hard way.
+- **[Ekya Nava redesign](https://ekya-nava-redesign.vercel.app)** — a school
+  site taken apart and put back together properly.
+- **[Portfolio](https://not-krishna.vercel.app/)** — the long version of all
+  of this, with case studies.
+
+### 🎒 inventory — 道具
+
+```text
+┌─ design ──────────────┬─ code ────────────────┬─ poking at ───────────┐
+│ Figma · Adobe Suite   │ React · Next.js       │ OpenCV                │
+│ design systems        │ TypeScript · Tailwind │ Figma plugins         │
+│ UX research           │ Node · Socket.io      │ design automation     │
+│ prototyping           │ Firebase · PWA        │ accessibility (a11y)  │
+└───────────────────────┴───────────────────────┴───────────────────────┘
 ```
-┌─ akito@bengaluru ────────────────────────────────┐
-│  role        product designer / creative          │
-│              technologist                         │
-│  design      Figma · Adobe · design systems ·     │
-│              UX research · prototyping            │
-│  code        React · Next.js · TypeScript ·       │
-│              Tailwind · Node · Firebase           │
-│  poking at   OpenCV · Figma plugins · design      │
-│              automation                           │
-│  also        teaching UI/UX, mentoring students   │
-│  fuel        filter coffee, lo-fi, late nights    │
-└───────────────────────────────────────────────────┘
-```
 
-### 仕事 — things I've built
+### 🌸 currently — 現在
 
-- **Capture** — event management that works offline, because venue Wi-Fi never does. Next.js + Firebase PWA, used at real events.
-- **[Chain Reaction Z](https://crx.run.place)** — a multiplayer game over WebSockets. Built it because the original deserved a better version.
-- **[Ekya Nava redesign](https://ekya-nava-redesign.vercel.app)** — admissions page rebuilt around one question: why do parents drop off here?
-- **[Portfolio](https://not-krishna.vercel.app/)** — case studies and the longer story.
+- Contributing to open source in design systems & creative coding —
+  small, tested, reviewed-like-a-human PRs. No drive-by nonsense.
+- Building **Pixel Culture**, a design studio rooted in Indian visual
+  language instead of generic Western minimalism.
+- Teaching, mentoring, and drinking filter coffee at unreasonable hours.
 
-### 現在 — right now
-
-Contributing to open source where design meets engineering — design systems, accessibility, Figma/Adobe tooling, creative coding. Small, careful PRs. I'd rather merge ten that matter than a hundred that don't.
-
-Also building **Pixel Culture**, a design practice rooted in Indian visual language. And exploring computer vision, because design tools should understand what they're looking at.
-
-### 連絡 — find me
+### 💾 save point — 連絡
 
 [portfolio](https://not-krishna.vercel.app/) ·
 [linkedin](https://www.linkedin.com/in/anandhukrishnaux) ·
 [behance](https://www.behance.net/4krishna) ·
 [instagram](https://instagram.com/akito.fr)
 
+<div align="center">
+
 ```text
-        桜 さくら
-         ❀ ❀
-      ❀       ❀        「 デザインは、使う人のために。」
-         ❀ ❀
-            ❀          design is for the people using it.
+                 ✿
+            ✿         ✿
+       「デザインは、使う人のために。」
+        design is for the people using it
+            ✿         ✿
+                 ✿
 ```
 
-<sub>made by hand, mostly at night (¬‿¬)</sub>
+<sub>made by hand, mostly at night (¬‿¬) · assets in this repo, steal the idea not the petals</sub>
+
+</div>
