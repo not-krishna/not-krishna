@@ -1,75 +1,66 @@
-<div align="center">
+```text
+                    ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. ･
+                         ___
+                        /   \
+                       /  ●  \        富 士 山
+                      /_______\
+                 〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜
+              〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜
+        ⛩
+       ─┼─          a n a n d h u   k r i s h n a
+      ──┼──         クリエイティブ・テクノロジスト
+     ───┼───
+    ────┼────       デザイン × コード
+   ─────┼─────
+```
 
-# Anandhu Krishna
+こんにちは、I'm Anandhu — most people online know me as **akito**, here I'm `not-krishna`.
 
-### Creative Technologist · Product Designer who builds
+I design products and then I build them. That order matters to me. Too many good designs die in handoff, so I learned React, and now the thing I draw in Figma is usually the thing that ships.
 
-I design SaaS, AI and dashboard experiences, then ship them with React,
-Tailwind and design systems — turning complexity into interfaces people
-actually enjoy using.
+My day job is product design — SaaS dashboards, AI tools, the kind of dense screens where every pixel has to earn its place. I care about design systems a lot, maybe too much. Tokens, components, the boring plumbing that decides whether a product still looks like itself two years later.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-not--krishna.vercel.app-6c3ce9?style=for-the-badge)](https://not-krishna.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anandhu%20Krishna-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anandhukrishnaux)
-[![Behance](https://img.shields.io/badge/Behance-4krishna-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/4krishna)
-[![Instagram](https://img.shields.io/badge/Instagram-akito.fr-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/akito.fr)
+```
+┌─ akito@bengaluru ────────────────────────────────┐
+│  role        product designer / creative          │
+│              technologist                         │
+│  design      Figma · Adobe · design systems ·     │
+│              UX research · prototyping            │
+│  code        React · Next.js · TypeScript ·       │
+│              Tailwind · Node · Firebase           │
+│  poking at   OpenCV · Figma plugins · design      │
+│              automation                           │
+│  also        teaching UI/UX, mentoring students   │
+│  fuel        filter coffee, lo-fi, late nights    │
+└───────────────────────────────────────────────────┘
+```
 
-</div>
+### 仕事 — things I've built
 
-## What I do
+- **Capture** — event management that works offline, because venue Wi-Fi never does. Next.js + Firebase PWA, used at real events.
+- **[Chain Reaction Z](https://crx.run.place)** — a multiplayer game over WebSockets. Built it because the original deserved a better version.
+- **[Ekya Nava redesign](https://ekya-nava-redesign.vercel.app)** — admissions page rebuilt around one question: why do parents drop off here?
+- **[Portfolio](https://not-krishna.vercel.app/)** — case studies and the longer story.
 
-- **Product design** — UX research, flows, wireframes and high-fidelity
-  prototypes in Figma for SaaS and AI products
-- **Design systems** — tokens, components and patterns that keep mobile and
-  web consistent as products scale
-- **Front-end engineering** — responsive React, Next.js and Tailwind
-  interfaces with an eye on performance and accessibility
-- **Design automation** — Figma plugins and tooling that remove repetitive
-  design work
-- **Teaching** — UI/UX instructor and mentor for students building real
-  startup projects
+### 現在 — right now
 
-## Selected work
+Contributing to open source where design meets engineering — design systems, accessibility, Figma/Adobe tooling, creative coding. Small, careful PRs. I'd rather merge ten that matter than a hundred that don't.
 
-- **[Capture](https://not-krishna.vercel.app/)** — offline-first event
-  management and volunteer coordination, built with Next.js, Firebase and
-  Tailwind as an installable PWA
-- **[Chain Reaction Z](https://crx.run.place)** — real-time multiplayer game
-  with React, Node.js and Socket.io
-- **[Ekya Nava redesign](https://ekya-nava-redesign.vercel.app)** —
-  research-backed admissions landing page focused on clarity and conversion
-- **[Portfolio](https://not-krishna.vercel.app/)** — case studies, brand
-  systems and product design work
+Also building **Pixel Culture**, a design practice rooted in Indian visual language. And exploring computer vision, because design tools should understand what they're looking at.
 
-## Toolbox
+### 連絡 — find me
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26?style=flat-square&logo=adobe&logoColor=white)
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=flat-square&logo=firebase&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5c3ee8?style=flat-square&logo=opencv&logoColor=white)
+[portfolio](https://not-krishna.vercel.app/) ·
+[linkedin](https://www.linkedin.com/in/anandhukrishnaux) ·
+[behance](https://www.behance.net/4krishna) ·
+[instagram](https://instagram.com/akito.fr)
 
-## Currently
+```text
+        桜 さくら
+         ❀ ❀
+      ❀       ❀        「 デザインは、使う人のために。」
+         ❀ ❀
+            ❀          design is for the people using it.
+```
 
-- Contributing to open source across design systems, the Figma/Adobe
-  ecosystem, creative coding and accessibility
-- Exploring computer vision with OpenCV for design tooling
-- Building Pixel Culture, an Indian-rooted design practice
-
-## Open source
-
-I care about the seam between design and engineering: accessible components,
-design tokens that survive contact with production, and tools that make
-designers faster. Contributions and experiments land here as they merge.
-
----
-
-<div align="center">
-
-*Design like an artist. Build like a craftsman. Ship like it matters.*
-
-</div>
+<sub>made by hand, mostly at night (¬‿¬)</sub>
