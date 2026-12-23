@@ -2,8 +2,6 @@
 
 <img src="assets/designer-hero-v2.svg" alt="Anandhu Krishna, creative technologist" width="100%"/>
 
-<img src="assets/stats-dashboard-v4.svg" alt="Open source work in numbers" width="100%"/>
-
 Product designer who ships code. SaaS, AI tools, dashboards, design systems.
 Based in Trivandrum and Bengaluru.
 
